@@ -1,5 +1,3 @@
-# EOD v2.0 Review and Conversion
-
 1. If Schema ID [#3800] = 00060 (Cervical Lymph Nodes, Unknown Primary of Head and Neck)
 
     -  If EOD Regional Nodes [#774] = 000, convert Schema Discriminator 1 [#3926] = 1 and manually review. (Changes the schema)
