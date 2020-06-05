@@ -11,7 +11,7 @@
 
 3. If Schema ID [#3800] = 00190 (Appendix)
 
-    - If EOD Primary Tumor [#772] = 050 (Low-grade appendiceal mucinous neoplasm confined by the muscularis propria (LAMN)), manually review the case.
+    - If EOD Primary Tumor [#772] = 050 (Low-grade appendiceal mucinous neoplasm confined by the muscularis propria (LAMN)), **manually review the case**.
         - LAMN is 8480/1, and due to the behavior, is not reportable. While LAMN is included in the AJCC manual, and was carried over into EOD Primary Tumor because of that, we have determined that it should not have been included and have removed code 050. For cases coded to 050, the registrar must review to determine:
 
             1. If this is a confirmed diagnosis of LAMN (8480/1), then Behavior should be corrected. (Please follow normal registry processes for handling a non-reportable case)
