@@ -9,42 +9,31 @@
     
     The value of 800 was not reused, so this conversion can always be applied.
 
-3. If Schema ID [#3800] = 00190 (Appendix)
-
-    - If EOD Primary Tumor [#772] = 050 (Low-grade appendiceal mucinous neoplasm confined by the muscularis propria (LAMN)), **manually review the case**.
-        - LAMN is 8480/1, and due to the behavior, is not reportable. While LAMN is included in the AJCC manual, and was carried over into EOD Primary Tumor because of that, we have determined that it should not have been included and have removed code 050. For cases coded to 050, the registrar must review to determine:
-
-            1. If this is a confirmed diagnosis of LAMN (8480/1), then Behavior should be corrected. (Please follow normal registry processes for handling a non-reportable case)
-            2. If this is an in situ case of another histology, including 8480/2 (which is very rare), then EOD Primary Tumor should be coded to 000. Update the histology if necessary.
-            3. If this is an invasive case (/3), then EOD Primary Tumor should be reassigned after review of the documentation.
-
-        The value of 050 was not reused, so this review can always be required.
-
-4. If Schema ID [#3800] = 00290 (NET Stomach) and EOD Mets [#776] = 20 or 30:
+3. If Schema ID [#3800] = 00290 (NET Stomach) and EOD Mets [#776] = 20 or 30:
     
     - These values flipped: Recode EOD Mets = 20 to be EOD Mets = 30; Recode EOD Mets = 30 to be EOD Mets = 20
     
     Since the values are still both used, you may wish to consider an edit requiring a manual review of cases with these values if the Schema ID Version Original < 2.0.
 
-5. If Schema ID [#3800] = 00360 (Lung)
+4. If Schema ID [#3800] = 00360 (Lung)
 
     - If Visceral and Parietal Pleural Invasion [#3937] = 1 or 2, convert Visceral and Parietal Pleural Invasion = 4
     - If Visceral and Parietal Pleural Invasion = 3, convert Visceral and Parietal Pleural Invasion = 5
     
     The values of 1 - 3 were not reused, so this conversion can always be applied. No review necessary.
 
-6. If Schema ID [#3800] = 00382 (Bone Spine)
+5. If Schema ID [#3800] = 00382 (Bone Spine)
 
     - If EOD Primary Tumor [#772] = 600, convert to EOD Primary Tumor = 750.
 
     The value of 600 was not reused, so this conversion can always be applied. No review is necessary.
 
-7. If Schema ID [#3800] = 00421 (Soft Tissue Abdomen and Thoracic) and Primary Site [#400] = C473, C475, C493-C495 and Date of Diagnosis [#390] is 2018-2020,
+6. If Schema ID [#3800] = 00421 (Soft Tissue Abdomen and Thoracic) and Primary Site [#400] = C473, C475, C493-C495 and Date of Diagnosis [#390] is 2018-2020,
     - Set Schema Discriminator 2 [#3927] = 8
     
     8 indicates a 2018-2020 diagnosis, so this can always be applied. No review is necessary.
 
-8. If Schema ID [#3800] = 00500 (Vulva), 00510 (Vagina), 00520 (Cervix), 00530 (Corpus Carcinoma and Carcinosarcoma), 00541 (Corpus Sarcoma), 00542 (Corpus Adenosarcoma), 00551 (Ovary), 00552 (Primary Peritoneal Carcinoma), 00553 (Fallopian Tube) or 00560 (Placenta), for FIGO Stage [#3836]
+7. If Schema ID [#3800] = 00500 (Vulva), 00510 (Vagina), 00520 (Cervix), 00530 (Corpus Carcinoma and Carcinosarcoma), 00541 (Corpus Sarcoma), 00542 (Corpus Adenosarcoma), 00551 (Ovary), 00552 (Primary Peritoneal Carcinoma), 00553 (Fallopian Tube) or 00560 (Placenta), for FIGO Stage [#3836]
     - FIGO stage is being converted from a 2 digit code to the actual stage values
 
         ```
@@ -81,19 +70,19 @@
 
     These values are not reused, so this conversion can always be applied. No review is necessary.
 
-9. If Schema ID [#3800] = 00530 (Corpus Carcinoma and Carcinosarcoma)
+8. If Schema ID [#3800] = 00530 (Corpus Carcinoma and Carcinosarcoma)
 
     - If Histology ICDO3 [#522] = 8380 and Behavior ICDO3 [#5423] = 2, manually review and set EOD Primary Tumor [#772] = 050, 070 or 080 as appropriate.
 
     This should always be done; AJCC ID will change to 53.
 
-10. If Schema ID [#3800] = 00551 (Ovary)
+9. If Schema ID [#3800] = 00551 (Ovary)
 
     - If Histology ICDO3 [#522] = 8441 and Behavior ICDO3 [#5423] = 2, Set EOD Primary Tumor [#772] = 050.
     
     This could always be applied; AJCC ID will change to 55. No review is necessary.
 
-11. If Schema ID [#3800] = 00553 (Fallopian Tube)
+10. If Schema ID [#3800] = 00553 (Fallopian Tube)
 
     - If Histology ICDO3 [#522] = 8441 and Behavior ICDO3 [#5423] = 2, manually review and set EOD Primary Tumor [#772] = 050, 070 or 080 as appropriate.
 
@@ -103,7 +92,7 @@
         
         The value of 200 was not reused, so this review can always be required.
 
-12. If Schema ID [#3800] = 00551 (Ovary), 00552 (Primary Peritoneal Carcinoma) or 00553 (Fallopian Tube)
+11. If Schema ID [#3800] = 00551 (Ovary), 00552 (Primary Peritoneal Carcinoma) or 00553 (Fallopian Tube)
 
     - If Residual Tumor Volume Post Cytoreduction [#3921] = 10, 20, convert Residual Tumor Volume Post Cytoreduction = 50
     - If Residual Tumor Volume Post Cytoreduction = 30, 40, convert Residual Tumor Volume Post Cytoreduction = 60
@@ -112,7 +101,7 @@
         
     The values of 10-40, 90-93 were not reused, so this conversion can always be applied. No review necessary.
 
-13. If Schema ID [#3800] = 00671 (Melanoma Iris)
+12. If Schema ID [#3800] = 00671 (Melanoma Iris)
 
     - If EOD Regional Nodes [#774] = 400, convert EOD Regional Nodes = 300 and manually review. (Discrete tumor nodules do not apply to Iris, so original coding was questionable)
     
@@ -121,13 +110,13 @@
     
         The value of 500 was not reused, so this conversion can always be applied. No review is necessary.
 
-14. If Schema ID [#3800] = 00672 (Melanoma Choroid and Ciliary Body)
+13. If Schema ID [#3800] = 00672 (Melanoma Choroid and Ciliary Body)
 
     - If EOD Regional Nodes [#774] = 500, convert EOD Regional Nodes = 300
         
     The value of 500 was not reused, so this conversion can always be applied. No review is necessary
 
-15. If Schema ID [#3800] = 00690 (Lacrimal Gland), for each of Grade Clinical [#3843], Grade Pathological [#3844], Grade Post Therapy [#3845]
+14. If Schema ID [#3800] = 00690 (Lacrimal Gland), for each of Grade Clinical [#3843], Grade Pathological [#3844], Grade Post Therapy [#3845]
 
     - If Grade = A, convert Grade = 1
     - If Grade = B, convert Grade = 2
@@ -136,7 +125,7 @@
     
     These values are not reused so this conversion can always be applied. No review is necessary.
 
-16. If Schema ID [#3800] = 00710 (Lymphoma Ocular Adnexa), for each of Grade Clinical [#3843], Grade Pathological [#3844], Grade Post Therapy [#3845]
+15. If Schema ID [#3800] = 00710 (Lymphoma Ocular Adnexa), for each of Grade Clinical [#3843], Grade Pathological [#3844], Grade Post Therapy [#3845]
 
     - If Grade = 4, convert Grade = 3
     - If Grade = 5, convert Grade = 4
@@ -144,7 +133,7 @@
         
     Codes 5 and L are not reused, so those conversions can always be applied. No review is necessary. However, Code 4 is still used, so you may wish to consider an edit requiring a manual review of cases with these values if the Schema ID Version Original < 2.0.
 
-17. If Schema ID [#3800] = 00822 (Plasma Cell Disorders) and EOD Primary Tumor [#772] = '500'
+16. If Schema ID [#3800] = 00822 (Plasma Cell Disorders) and EOD Primary Tumor [#772] = '500'
 
     - Histology ICDO3 [#522] = 9731 or 9734, convert Histology ICDO3 [#522] = 9732 and manually review. (Changes the schema)
     
