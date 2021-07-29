@@ -22,7 +22,7 @@
 - Schema ID [3800] = 00480 (Breast) and Histology ICDO3 [522] = 8509 and Behavior ICDO3 [523] = 2
     - Recalculate AJCC ID [995] (will go to 48.1)
     - Recalculate TNM Edition Number [1060] (will go to 08)
-    - If TNM is required, set defaults:
+    - If TNM is required, set defaults
         - If RX Summ—Surgery Prim Site [1290] = 20-45
             - Set AJCC TNM Path T [1011] = pTis(DCIS)
             - Set AJCC TNM Path N [1012] = cN0
