@@ -102,7 +102,6 @@
 - Recalculate Schema ID [3800] (00450 – Soft Tissue Rare)
 - Recalculate AJCC ID [995] (45)
 - Recalculate TNM Edition Number [1060] (88)
-
 - Set AJCC TNM Clin T [1001] = blank or 88
 - Set AJCC TNM Clin N [1002] = blank or 88
 - Set AJCC TNM Clin M [1003] = blank or 88
@@ -139,7 +138,7 @@
 (This can always be applied. EOD Mets value of 05 is new. No review necessary)
 
 ## 8) Schema ID [3800] = 09520 (Cervix V9), 00520 (Cervix 8th), 00510 (Vagina), 00500 (Vulva)
-
+### Summary Explanation
 - Lymph Node Status: Femoral-Inguinal, Para-aortic and Pelvic [3884] is being split into one item per node type.
     - LN Status Femoral-Inguinal [3959]: (Vagina, Vulva)
     - LN Status Para-aortic [3958]: (Cervix and Vagina)
@@ -147,7 +146,7 @@
 - LN Assessment Method Femoral-Inguinal [3871] is being removed from Cervix
 - LN Assessment Method Para-Aortic [3872] is being removed from Vulva
 
-
+### Conversion
 - If Lymph Node Status: Femoral-Inguinal, Para-aortic and Pelvic is 0, 8 or 9, set the new fields for the schema to the same value (0, 8 or 9 respectively)
 - Else
     - If Lymph Node Status: Femoral-Inguinal, Para-aortic and Pelvic = 1, 4, 5, 7 and Schema ID = 00500, 00510, set LN Status Femoral-Inguinal = 1, else set LN Status Femoral-Inguinal = 0
