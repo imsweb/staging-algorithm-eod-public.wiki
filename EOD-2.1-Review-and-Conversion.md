@@ -154,8 +154,8 @@
 
 (These can always be applied. Lymph Node Status: Femoral-Inguinal, Para-aortic and Pelvic will not be reused. This data item will be retired in the future. No review necessary)
 
-## Schema ID [3800] = 00520, 09520, set LN Assessment Method Femoral-Inguinal [3871] to blank
-## Schema ID = 00500 [3800], set LN Assessment Method Para-Aortic [3872] to blank
+- Schema ID [3800] = 00520, 09520, set LN Assessment Method Femoral-Inguinal [3871] to blank
+- Schema ID = 00500 [3800], set LN Assessment Method Para-Aortic [3872] to blank
 
 (These can always be applied. LN Assessment for the specific nodes is being removed from the indicated schemas. No review necessary)
 
