@@ -1,5 +1,3 @@
-# EOD v2.1 Review and Conversion
-
 ## Histologies where AJCC eligibility has changed within a Schema:
 
     A) Schema ID/Histology combinations are now eligible for AJCC staging, manually review:
