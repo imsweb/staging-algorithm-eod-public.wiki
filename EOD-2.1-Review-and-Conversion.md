@@ -1,6 +1,6 @@
-# Histologies where AJCC eligibility has changed within a Schema:
+## 1) Histologies where AJCC eligibility has changed within a Schema:
 
-## Schema ID/Histology combinations are now eligible for AJCC staging, manually review
+### A) Schema ID/Histology combinations are now eligible for AJCC staging, manually review
 
 - Schema ID [3800] = 00150 (Cutaneous Squamous Cell Carcinoma of the Head and Neck) and Histology ICDO3 [522] = 8402
 - Schema ID [3800] = 00170, 00180 (Stomach, Small Intestine) and Histology ICDO3 [522] = 8213
@@ -17,7 +17,7 @@
 
 (These can always be applied. These histologies in the stated schemas are now eligible for AJCC staging.)
 
-## Schema/Histology/Behavior combination is now eligible for AJCC staging, defaults provided
+### B) Schema/Histology/Behavior combination is now eligible for AJCC staging, defaults provided
 
 - Schema ID [3800] = 00480 (Breast) and Histology ICDO3 [522] = 8509 and Behavior ICDO3 [523] = 2
     - Recalculate AJCC ID [995] (will go to 48.1)
@@ -42,7 +42,7 @@
 
 (This can always be applied. 8509/2 is now eligible for AJCC staging. No review necessary)
 
-- Schema/Histology combinations are no longer eligible for AJCC staging:
+### C) Schema/Histology combinations are no longer eligible for AJCC staging:
     - Schema ID [3800] = 00150 (Cutaneous Squamous Cell Carcinoma of the Head and Neck) and Histology ICDO3 [522] = 8400
     - Schema ID [3800] = 09520 (Cervix Version 9) and Histology ICDO3 [522] = 8200, 8720
         - Recalculate AJCC ID [995] (will go to XX)
@@ -59,7 +59,7 @@
 
 (These can always be applied. These histologies are no longer eligible for AJCC staging. No review necessary)
 
-## Schema ID [3800] = 00421 (Soft Tissue Abdomen & Thoracic) and Primary Site [400] = C474 and Date of Diagnosis [390] is 2018-2020
+## 2) Schema ID [3800] = 00421 (Soft Tissue Abdomen & Thoracic) and Primary Site [400] = C474 and Date of Diagnosis [390] is 2018-2020
 
 - Recalculate Schema ID [3800] (will be changed to 00410)
 - Recalculate AJCC ID [995]
@@ -67,15 +67,15 @@
 
 (This can always be applied. C474 is changing schemas for 2018-2020)
 
-## Soft Tissue Rare and Soft Tissue Other: (Schema split and name modified)
+## 3) Soft Tissue Rare and Soft Tissue Other: (Schema split and name modified)
 
-### Schema ID [3800] = 00450 and AJCC ID [995] = XX
+### A) Schema ID [3800] = 00450 and AJCC ID [995] = XX
 
 - Set Schema ID [3800] = 00459 (Soft Tissue Other - new)
 
 (This can always be applied. The schema as split into Soft Tissue Other, containing the non-AJCC eligible combinations and Soft Tissue Rare, which matches Chapter 45. All field definitions within Soft Tissue Rare and Soft Tissue Other are the same. No review necessary)
 
-### Schema ID [3800] = 00450 and one of the following combinations
+### B) Schema ID [3800] = 00450 and one of the following combinations
     
 - Primary Site [400] = C473, C475, C493-C495, Histology ICDO3 [522] = 8901, 8910-8920, 9120, 9133, 9180 and Schema Discriminator 2 [3927] = 9
 - Primary Site [400] = C481-C488, Histology ICDO3 [522] = 8806, 8930-8931 and Sex [220] = 4
@@ -85,7 +85,7 @@
 
 (These can always be applied. These histologies are not eligible for AJCC staging. Since Soft Tissue Rare did not have T, N, M or Stage Group defined, there is no need to adjust those field values. No review necessary)
 
-### Schema ID [3800] = 00700 (Orbital Sarcoma) and Histology ICDO3 [522] = 9222
+### C) Schema ID [3800] = 00700 (Orbital Sarcoma) and Histology ICDO3 [522] = 9222
 
 - If Primary Site [400] = C690-C695, C699, C723
     - Set Schema ID [3800] = 00450 (Soft Tissue Rare)
@@ -96,7 +96,7 @@
 
 (These can always be applied. 9222 is a (relatively) new histology and is now part of chapter 45.)
 
-## Primary Site [400] = C530-C539 and Histology ICDO3 [522] = 8815, 8901, 8912, 8920, 9120, 9133, 9180, 9222, 9581 and Date of Diagnosis Year [390] >= 2021
+## 4) Primary Site [400] = C530-C539 and Histology ICDO3 [522] = 8815, 8901, 8912, 8920, 9120, 9133, 9180, 9222, 9581 and Date of Diagnosis Year [390] >= 2021
 
 - Recalculate Schema ID [3800] (00450 – Soft Tissue Rare)
 - Recalculate AJCC ID [995] (45)
@@ -115,7 +115,7 @@
 
 (This can always be applied. These histologies have moved to Soft Tissue Rare for 2021 and later)
 
-## Primary Site [400] = C530-C539 and Histology ICDO3 [522] = 8710-8714, 8800-8803, 8805, 8810-8814, 8816-8858, 8860-8900, 8902-8910, 8921-8941, 8951-8976, 8981-8990, 8992-9016, 9030-9043, 9045-9105, 9111, 9121-9132, 9135-9138, 9141-9175, 9181-9221, 9230, 9240-9365, 9370-9580, 9582 and Date of Diagnosis Year [390] >= 2021
+## 5) Primary Site [400] = C530-C539 and Histology ICDO3 [522] = 8710-8714, 8800-8803, 8805, 8810-8814, 8816-8858, 8860-8900, 8902-8910, 8921-8941, 8951-8976, 8981-8990, 8992-9016, 9030-9043, 9045-9105, 9111, 9121-9132, 9135-9138, 9141-9175, 9181-9221, 9230, 9240-9365, 9370-9580, 9582 and Date of Diagnosis Year [390] >= 2021
 
 - Recalculate Schema ID (00528 - Cervix Sarcoma)
 - Recalculate AJCC ID [995]
@@ -125,19 +125,19 @@
 
 (This can always be applied. Cervix Sarcoma is a new Schema and histologies used to be in several different schemas including Cervix V9, GIST, Soft Tissue Abdomen and Thoracic, Soft Tissue Rare and Soft Tissue Other. If you do this AFTER the Lymph Node Status recode (8), those fields would be correctly recoded)
 
-## Schema ID [3800] = 00280 (Pancreas)
+## 6) Schema ID [3800] = 00280 (Pancreas)
 
 - If you derived the EOD based T, N, M and Stage Group, re-calculate these values
 
 (This can always be applied. One of the calculation tables was updated. No review necessary)
 
-## Schema ID [3800] = 00370 (Pleural Mesothelioma)
+## 7) Schema ID [3800] = 00370 (Pleural Mesothelioma)
 
 - If EOD Mets [776] = 00 and Pleural Effusion [3913] = 2 (Pleural effusion present, malignant), set EOD Mets = 05
 
 (This can always be applied. EOD Mets value of 05 is new. No review necessary)
 
-## Schema ID [3800] = 09520 (Cervix V9), 00520 (Cervix 8th), 00510 (Vagina), 00500 (Vulva)
+## 8) Schema ID [3800] = 09520 (Cervix V9), 00520 (Cervix 8th), 00510 (Vagina), 00500 (Vulva)
 
 - Lymph Node Status: Femoral-Inguinal, Para-aortic and Pelvic [3884] is being split into one item per node type.
     - LN Status Femoral-Inguinal [3959]: (Vagina, Vulva)
@@ -145,6 +145,7 @@
     - LN Status Pelvic [3957]: (Cervix, Vagina and Vulva)
 - LN Assessment Method Femoral-Inguinal [3871] is being removed from Cervix
 - LN Assessment Method Para-Aortic [3872] is being removed from Vulva
+
 
 - If Lymph Node Status: Femoral-Inguinal, Para-aortic and Pelvic is 0, 8 or 9, set the new fields for the schema to the same value (0, 8 or 9 respectively)
 - Else
@@ -155,21 +156,22 @@
 (These can always be applied. Lymph Node Status: Femoral-Inguinal, Para-aortic and Pelvic will not be reused. This data item will be retired in the future. No review necessary)
 
 - Schema ID [3800] = 00520, 09520, set LN Assessment Method Femoral-Inguinal [3871] to blank
-- Schema ID = 00500 [3800], set LN Assessment Method Para-Aortic [3872] to blank
+- Schema ID [3800] = 00500, set LN Assessment Method Para-Aortic [3872] to blank
 
 (These can always be applied. LN Assessment for the specific nodes is being removed from the indicated schemas. No review necessary)
 
-## Schema ID [3800] = 00530 (Corpus Carcinoma and Carcinosarcoma) and EOD Primary Tumor [772] = 070, 080
+## 9) Schema ID [3800] = 00530 (Corpus Carcinoma and Carcinosarcoma) and EOD Primary Tumor [772] = 070, 080
 
 - Set EOD Primary Tumor = 050
 
 (This can always be applied. These codes are being removed. No review necessary)
 
-## Schema ID [3800] = 09520 (Cervix Version 9) and Date of Diagnosis Year [390] >= 2021
+## 10) Schema ID [3800] = 09520 (Cervix Version 9) and Date of Diagnosis Year [390] >= 2021
 
 - Manually review to set p16 [3956] if required by your standard setter
 
-## Schema ID [3800] = 00795 (Lymphoma-CLL/SLL) and Primary Site [400] is NOT C421
+## 11) Schema ID [3800] = 00795 (Lymphoma-CLL/SLL) 
+### A) If Schema ID [3800] = 00795 (Lymphoma-CLL/SLL) and Primary Site [400] is NOT C421
 
 - Set Lymphocytosis [3885] = 5
 - Set Adenopathy [3804] = 5
@@ -179,13 +181,13 @@
 
 (This can always be applied. 5 is a new code for these fields. These will cause Derived Rai Stage [3955] to be set to 8. No review necessary)
 
-## Schema ID [3800] = 00795 (Lymphoma-CLL/SLL)
+### B) If Schema ID [3800] = 00795 (Lymphoma-CLL/SLL)
 
 - Calculate Derived Rai Stage [3955]
 
 (This can always be applied. No review necessary)
 
-## Schema ID [3800] = 00821 (Plasma Cell Myeloma) and Schema Discriminator 1 [3926] = 1 or 9,
+## 12) Schema ID [3800] = 00821 (Plasma Cell Myeloma) and Schema Discriminator 1 [3926] = 1 or 9
 
 - Set Serum Beta-2 Microglobulin Pretreatment Level [3931] = 5
 - Set Serum Albumin Pretreatment Level [3930] = 5
@@ -196,7 +198,7 @@
 
 # AFTER the updated version (SEER Staging API version 2.1) has been run across the database:
 
-## Schema ID [3800] = 00811 (Mycosis Fungoides) and Primary Site [400] is not C000-C002, C006, C440-C449, C510-C512, C518-C519, C600-C602, C608-C609, C632)
+## 13) Schema ID [3800] = 00811 (Mycosis Fungoides) and Primary Site [400] is not C000-C002, C006, C440-C449, C510-C512, C518-C519, C600-C602, C608-C609, C632)
 
 - Set EOD Primary Tumor [772] = 999
 - Set EOD Regional Nodes [774] = 999
@@ -210,7 +212,7 @@
 
 Alternately: If Schema ID [3800] is NOT 00811 and Histology ICD-O-3 [522] = 9700-9701, Recalculate and then set the defaults as described.
 
-## Schema ID [3800] = 99999 (Ill-Defined Other) and Primary Site [400] = C760
+## 14) Schema ID [3800] = 99999 (Ill-Defined Other) and Primary Site [400] = C760
 
 - Set Schema Discriminator 1 [3926] = blank
 - Set EOD Primary Tumor [772] = 888
@@ -224,7 +226,7 @@ Alternately: If Schema ID [3800] is NOT 00811 and Histology ICD-O-3 [522] = 9700
 
 Alternately: If Schema ID [3800] = 00060 and Histology ICD-O-3 [522] is not 8010, 8046, 8051-8052, 8070-8074, 8082-8084, 8121, 8140, 8147, 8200, 8310, 8430, 8450, 8480, 8525, 8550, 8562, 8941, 9700, 9701, Recalculate and then set the defaults as described
 
-## AJCC ID [995] is NOT XX and TNM Edition Number [1060] = 88
+## 15) AJCC ID [995] is NOT XX and TNM Edition Number [1060] = 88
 
 - Set TNM Edition Number = 08
 
