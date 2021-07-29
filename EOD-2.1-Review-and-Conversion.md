@@ -42,20 +42,21 @@
 
 (This can always be applied. 8509/2 is now eligible for AJCC staging. No review necessary)
 
-### C) Schema/Histology combinations are no longer eligible for AJCC staging:
-    - Schema ID [3800] = 00150 (Cutaneous Squamous Cell Carcinoma of the Head and Neck) and Histology ICDO3 [522] = 8400
-    - Schema ID [3800] = 09520 (Cervix Version 9) and Histology ICDO3 [522] = 8200, 8720
-        - Recalculate AJCC ID [995] (will go to XX)
-        - Recalculate TNM Edition Number [1060] (will go to 88)
-        - Set AJCC TNM Clin T [1001] = blank or 88
-        - Set AJCC TNM Clin N [1002] = blank or 88
-        - Set AJCC TNM Clin M [1003] = blank or 88
-        - Set AJCC TNM Clin Stage Group [1004] = 88
-        - Set AJCC TNM Path T [1011] = blank or 88
-        - Set AJCC TNM Path N [1012] = blank or 88
-        - Set AJCC TNM Path M [1013] = blank or 88
-        - Set AJCC TNM Path Stage Group [1014] = 88
-        - Blank out all AJCC TNM Post Therapy Path [1021-1024] and AJCC TNM Post Therapy Clin [1062-1067] fields and all Suffix [1031-1036] fields
+### C) Schema/Histology combinations are no longer eligible for AJCC staging
+
+- Schema ID [3800] = 00150 (Cutaneous Squamous Cell Carcinoma of the Head and Neck) and Histology ICDO3 [522] = 8400
+- Schema ID [3800] = 09520 (Cervix Version 9) and Histology ICDO3 [522] = 8200, 8720
+    - Recalculate AJCC ID [995] (will go to XX)
+    - Recalculate TNM Edition Number [1060] (will go to 88)
+    - Set AJCC TNM Clin T [1001] = blank or 88
+    - Set AJCC TNM Clin N [1002] = blank or 88
+    - Set AJCC TNM Clin M [1003] = blank or 88
+    - Set AJCC TNM Clin Stage Group [1004] = 88
+    - Set AJCC TNM Path T [1011] = blank or 88
+    - Set AJCC TNM Path N [1012] = blank or 88
+    - Set AJCC TNM Path M [1013] = blank or 88
+    - Set AJCC TNM Path Stage Group [1014] = 88
+    - Blank out all AJCC TNM Post Therapy Path [1021-1024] and AJCC TNM Post Therapy Clin [1062-1067] fields and all Suffix [1031-1036] fields
 
 (These can always be applied. These histologies are no longer eligible for AJCC staging. No review necessary)
 
